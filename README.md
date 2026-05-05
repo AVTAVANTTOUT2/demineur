@@ -50,4 +50,5 @@ Les numéros de ligne et de colonne sont affichés sur les bords du plateau.
 
 ## Journal des modifications
 
+- **2026-05-05** : Dépot public GitHub — [github.com/AVTAVANTTOUT2/demineur](https://github.com/AVTAVANTTOUT2/demineur), branche `main`, ajout d’un `.gitignore` Python.
 - **2026-05-05** : Création du projet — jeu jouable dans le terminal avec préréglages débutant / intermédiaire / expert, couleurs ANSI si sortie interactive, aide intégrée.
